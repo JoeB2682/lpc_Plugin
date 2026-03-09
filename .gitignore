@@ -1,0 +1,7 @@
+/Builds/
+/.vs/
+/*.sln
+/*.vcxproj*
+/*.filters
+/*.user
+/JUCE/
